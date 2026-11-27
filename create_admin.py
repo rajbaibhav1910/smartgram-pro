@@ -1,4 +1,4 @@
-"""
+﻿"""
 create_admin.py
 Creates the platform SUPER_ADMIN account (multi-tenant platform administrator).
 Run once; change the password after first login.
@@ -24,7 +24,7 @@ table    = dynamodb.Table(table_name)
 
 existing = table.scan(FilterExpression=boto3.dynamodb.conditions.Attr('username').eq(username))
 if existing['Count'] > 0:
-    print(f"[!] User '{username}' already exists — nothing done.")
+    print(f"[!] User '{username}' already exists - nothing done.")
     raise SystemExit(1)
 
 table.put_item(Item={
@@ -32,7 +32,7 @@ table.put_item(Item={
     'username':      username,
     'email':         email,
     'password_hash': hashlib.sha256(password.encode()).hexdigest(),
-    'role':          'super_admin',   # platform-wide; no panchayatId
+    'role':          'super_admin',   # platform-wide; no panchayat_id
     'village':       'Platform',
     'phone':         '',
     'created_at':    datetime.now().isoformat()
