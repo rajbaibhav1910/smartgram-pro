@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+﻿import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
@@ -39,7 +39,7 @@ export default function SchemeDetailPage() {
     [data, id],
   )
 
-  // The list API has no per-id 404 — an unknown id simply matches nothing
+  // The list API lacks a per-id endpoint; unknown IDs yield no match (not a 404)
   usePageTitle(scheme ? scheme.name : t('schemes.notFoundTitle'))
 
   const handleShare = async () => {
@@ -204,7 +204,7 @@ export default function SchemeDetailPage() {
         <p className="text-sm text-text-muted leading-relaxed">{scheme.description}</p>
       </Card>
 
-      {/* How to apply — honest guidance only; no fabricated steps or document lists */}
+      {/* How to apply — guidance only; no fabricated steps or document lists */}
       <Card className="p-5 md:p-6 mb-5">
         <h2 className="h4 mb-3">{t('schemes.howToApply')}</h2>
         <ol className="space-y-3 text-sm">
