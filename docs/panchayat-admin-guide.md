@@ -1,4 +1,4 @@
-# Panchayat Admin Guide
+﻿# Panchayat Admin Guide
 
 ## First login
 
@@ -6,7 +6,7 @@
    admin account from the Platform Administration panel.
 2. Log in with the credentials you received. You land directly in your
    Panchayat's workspace — the header always shows
-   **Panchayat: \<your Panchayat name\>** so you always know which tenant you
+   **Panchayat: <your Panchayat name>** so you always know which tenant you
    are operating on.
 3. You can only ever see and manage **your own Panchayat's** complaints,
    notices, and map. Attempts to open other Panchayats' data are blocked by
